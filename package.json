@@ -1,0 +1,23 @@
+{
+  "name": "variantgate-pi",
+  "version": "0.32.0",
+  "description": "Ask a person before Pi runs a shell command, writes or edits a file, runs a codemode script or uses an MCP tool. Approve or deny from the VariantGate inbox, your phone, Slack or Telegram.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "approvals",
+    "human-in-the-loop",
+    "permissions",
+    "security"
+  ],
+  "homepage": "https://variantgate.com/docs/integrations/pi",
+  "repository": "github:Clensh/variantgate-pi",
+  "license": "MIT",
+  "author": "VariantGate <support@variantgate.com>",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./extensions/variantgate.js"
+    ]
+  }
+}
