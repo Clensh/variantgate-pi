@@ -15,7 +15,7 @@ pi install git:github.com/Clensh/variantgate-pi
 Then give it an agent key, once per computer:
 
 ```sh
-npx -y https://variantgate.com/sdk/variantgate-agent-0.32.2.tgz login
+npx -y https://variantgate.com/sdk/variantgate-agent-0.32.3.tgz login
 ```
 
 That opens the browser to sign in or make a free account and saves a key on this computer. Or make a key on the Agents page at [variantgate.com](https://variantgate.com/login?from=pi-readme) and set `VARIANTGATE_KEY` in the environment Pi starts in.

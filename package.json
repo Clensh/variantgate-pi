@@ -1,6 +1,6 @@
 {
   "name": "variantgate-pi",
-  "version": "0.32.2",
+  "version": "0.32.3",
   "description": "Ask a person before Pi runs a shell command, writes or edits a file, runs a codemode script or uses an MCP tool. Approve or deny from the VariantGate inbox, your phone, Slack or Telegram.",
   "keywords": [
     "pi-package",
