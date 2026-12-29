@@ -4,6 +4,35 @@ A [Pi](https://github.com/earendil-works/pi) extension that asks a person before
 
 Pi itself asks nobody: its security docs say it "does not ask for approval before every tool call". This adds the approval step, in the terminal app, in `pi -p` and in JSON and RPC modes.
 
+## Try a write without an account
+
+With Pi 1.12.0 on your PATH and Node.js 22.19 or later, run
+
+```sh
+git clone --depth 1 https://github.com/Clensh/variantgate-pi
+cd variantgate-pi
+node trial/run.mjs
+```
+
+A scripted model on localhost asks Pi to read a note and write
+`variantgate-pi-trial.txt`. Pi uses its real tools in a temporary directory.
+The trial ignores saved keys and loads this extension for one run only.
+It needs no model subscription. Expect
+`Read succeeded. VariantGate blocked the write. No file was created.`
+
+To decide the same write in [your inbox](https://variantgate.com/login?from=pi-trial&utm_source=github&utm_medium=readme&utm_campaign=pi_trial), use the bundled CLI from that folder.
+
+```sh
+node hooks/variantgate.mjs login
+node trial/run.mjs --inbox
+```
+
+Deny the first request from `pi`. Run the second command again and approve.
+The trial checks the extension's decision and the file contents, then removes
+the temporary directory. Inbox mode sends the trial file name, text and
+temporary working path to VariantGate. Existing rules can answer the request.
+The login saves a key. To keep using the extension, install it below and skip login.
+
 ## Install
 
 Needs Pi 1.10 or later and Node.js 20 or later.
